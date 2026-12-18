@@ -1,6 +1,6 @@
 ---
 name: computer-use
-description: Control Windows apps from ChatGPT
+description: Control Windows apps autonomously
 ---
 
 # Computer Use
